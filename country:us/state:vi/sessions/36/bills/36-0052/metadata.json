@@ -97,7 +97,8 @@
     "logs_latest_update": "2026-07-21T18:59:46Z",
     "text_extraction_unavailable": {
       "reason": "download_failed",
-      "checked_at": "2026-11-28T10:24:36.639301Z"
+      "checked_at": "2026-12-13T13:52:11.290625Z",
+      "from_logs_update": "2026-07-21T18:59:46Z"
     }
   }
 }
