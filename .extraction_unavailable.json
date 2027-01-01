@@ -1,102 +1,884 @@
 [
   {
-    "bill_id": "36-0078",
+    "bill_id": "36-0001",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0078/metadata.json"
+    "checked_at": "2026-12-28T22:06:27.037546Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0001/metadata.json"
   },
   {
-    "bill_id": "36-0008",
+    "bill_id": "36-0002",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0008/metadata.json"
+    "checked_at": "2026-12-28T14:32:43.527222Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0002/metadata.json"
   },
   {
-    "bill_id": "36-0065",
+    "bill_id": "36-0003",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0065/metadata.json"
+    "checked_at": "2026-12-28T18:01:38.996450Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0003/metadata.json"
   },
   {
-    "bill_id": "36-0044",
+    "bill_id": "36-0004",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0044/metadata.json"
-  },
-  {
-    "bill_id": "36-0123",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0123/metadata.json"
-  },
-  {
-    "bill_id": "36-0048",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0048/metadata.json"
-  },
-  {
-    "bill_id": "36-0137",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0137/metadata.json"
-  },
-  {
-    "bill_id": "36-0143",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0143/metadata.json"
-  },
-  {
-    "bill_id": "36-0074",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0074/metadata.json"
-  },
-  {
-    "bill_id": "36-0038",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0038/metadata.json"
-  },
-  {
-    "bill_id": "36-0106",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0106/metadata.json"
-  },
-  {
-    "bill_id": "36-0067",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0067/metadata.json"
-  },
-  {
-    "bill_id": "36-0060",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0060/metadata.json"
-  },
-  {
-    "bill_id": "36-0030",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0030/metadata.json"
-  },
-  {
-    "bill_id": "36-0091",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0091/metadata.json"
+    "checked_at": "2026-12-28T17:42:04.989277Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0004/metadata.json"
   },
   {
     "bill_id": "36-0005",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0005/metadata.json"
-  },
-  {
-    "bill_id": "36-0122",
-    "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0122/metadata.json"
+    "checked_at": "2026-12-29T09:25:05.558506Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0005/metadata.json"
   },
   {
     "bill_id": "36-0006",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0006/metadata.json"
+    "checked_at": "2026-12-29T09:44:38.572150Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0006/metadata.json"
+  },
+  {
+    "bill_id": "36-0007",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:35:30.987899Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0007/metadata.json"
+  },
+  {
+    "bill_id": "36-0008",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T07:47:01.500861Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0008/metadata.json"
+  },
+  {
+    "bill_id": "36-0009",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T07:05:20.649504Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0009/metadata.json"
+  },
+  {
+    "bill_id": "36-0010",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T23:44:32.840705Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0010/metadata.json"
+  },
+  {
+    "bill_id": "36-0011",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T03:42:43.620678Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0011/metadata.json"
+  },
+  {
+    "bill_id": "36-0012",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T06:19:35.460263Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0012/metadata.json"
+  },
+  {
+    "bill_id": "36-0013",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:22:27.508430Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0013/metadata.json"
+  },
+  {
+    "bill_id": "36-0014",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T23:18:21.311696Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0014/metadata.json"
+  },
+  {
+    "bill_id": "36-0015",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T02:50:28.723906Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0015/metadata.json"
+  },
+  {
+    "bill_id": "36-0016",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T06:39:11.638502Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0016/metadata.json"
+  },
+  {
+    "bill_id": "36-0017",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T04:54:37.939764Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0017/metadata.json"
+  },
+  {
+    "bill_id": "36-0018",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T01:45:02.837598Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0018/metadata.json"
+  },
+  {
+    "bill_id": "36-0019",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T02:57:00.669615Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0019/metadata.json"
+  },
+  {
+    "bill_id": "36-0020",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:02:49.036265Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0020/metadata.json"
+  },
+  {
+    "bill_id": "36-0021",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T02:24:18.257659Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0021/metadata.json"
+  },
+  {
+    "bill_id": "36-0022",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T21:46:49.672995Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0022/metadata.json"
+  },
+  {
+    "bill_id": "36-0023",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T15:31:32.647889Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0023/metadata.json"
+  },
+  {
+    "bill_id": "36-0024",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T22:12:58.396168Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0024/metadata.json"
+  },
+  {
+    "bill_id": "36-0025",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:15:55.153872Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0025/metadata.json"
+  },
+  {
+    "bill_id": "36-0026",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T01:16:01.437366Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0026/metadata.json"
+  },
+  {
+    "bill_id": "36-0027",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T15:11:57.828299Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0027/metadata.json"
+  },
+  {
+    "bill_id": "36-0028",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T16:36:48.180318Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0028/metadata.json"
+  },
+  {
+    "bill_id": "36-0029",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T14:00:08.723205Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0029/metadata.json"
+  },
+  {
+    "bill_id": "36-0030",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T09:11:59.952924Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0030/metadata.json"
+  },
+  {
+    "bill_id": "36-0031",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T20:28:20.655573Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0031/metadata.json"
+  },
+  {
+    "bill_id": "36-0032",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T18:08:11.427726Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0032/metadata.json"
+  },
+  {
+    "bill_id": "36-0033",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T22:45:39.734175Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0033/metadata.json"
+  },
+  {
+    "bill_id": "36-0034",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T20:15:15.684914Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0034/metadata.json"
+  },
+  {
+    "bill_id": "36-0035",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T23:31:27.625412Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0035/metadata.json"
   },
   {
     "bill_id": "36-0036",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0036/metadata.json"
+    "checked_at": "2026-12-29T09:51:10.613873Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0036/metadata.json"
+  },
+  {
+    "bill_id": "36-0037",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T14:45:46.971808Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0037/metadata.json"
+  },
+  {
+    "bill_id": "36-0038",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T08:39:17.973650Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0038/metadata.json"
+  },
+  {
+    "bill_id": "36-0039",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T04:21:57.796459Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0039/metadata.json"
+  },
+  {
+    "bill_id": "36-0040",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T05:07:40.521456Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0040/metadata.json"
+  },
+  {
+    "bill_id": "36-0041",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T04:48:05.936381Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0041/metadata.json"
+  },
+  {
+    "bill_id": "36-0042",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T05:40:25.544881Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0042/metadata.json"
+  },
+  {
+    "bill_id": "36-0043",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T03:29:38.811105Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0043/metadata.json"
+  },
+  {
+    "bill_id": "36-0044",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T08:00:03.908947Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0044/metadata.json"
+  },
+  {
+    "bill_id": "36-0045",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T19:55:41.067462Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0045/metadata.json"
+  },
+  {
+    "bill_id": "36-0046",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T06:52:14.326360Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0046/metadata.json"
+  },
+  {
+    "bill_id": "36-0047",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:48:35.354004Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0047/metadata.json"
+  },
+  {
+    "bill_id": "36-0048",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T08:13:10.808324Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0048/metadata.json"
+  },
+  {
+    "bill_id": "36-0049",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T03:03:32.811962Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0049/metadata.json"
+  },
+  {
+    "bill_id": "36-0050",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T23:51:04.802008Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0050/metadata.json"
+  },
+  {
+    "bill_id": "36-0051",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T00:49:56.322708Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0051/metadata.json"
+  },
+  {
+    "bill_id": "36-0052",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T14:19:39.292044Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0052/metadata.json"
+  },
+  {
+    "bill_id": "36-0053",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T21:14:06.773290Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0053/metadata.json"
+  },
+  {
+    "bill_id": "36-0054",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T04:41:34.714879Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0054/metadata.json"
+  },
+  {
+    "bill_id": "36-0055",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T14:52:19.404010Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0055/metadata.json"
+  },
+  {
+    "bill_id": "36-0056",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T15:57:40.681207Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0056/metadata.json"
+  },
+  {
+    "bill_id": "36-0057",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T00:43:22.909352Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0057/metadata.json"
+  },
+  {
+    "bill_id": "36-0058",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T06:45:43.117985Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0058/metadata.json"
+  },
+  {
+    "bill_id": "36-0059",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T14:58:53.361412Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0059/metadata.json"
+  },
+  {
+    "bill_id": "36-0060",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T09:05:28.451154Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0060/metadata.json"
+  },
+  {
+    "bill_id": "36-0061",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T13:53:36.266810Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0061/metadata.json"
+  },
+  {
+    "bill_id": "36-0062",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T06:06:32.785975Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0062/metadata.json"
+  },
+  {
+    "bill_id": "36-0063",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T16:10:42.909422Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0063/metadata.json"
+  },
+  {
+    "bill_id": "36-0064",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T18:47:22.384445Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0064/metadata.json"
+  },
+  {
+    "bill_id": "36-0065",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T07:53:32.616097Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0065/metadata.json"
+  },
+  {
+    "bill_id": "36-0066",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:28:58.674990Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0066/metadata.json"
+  },
+  {
+    "bill_id": "36-0067",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T08:58:54.892663Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0067/metadata.json"
+  },
+  {
+    "bill_id": "36-0068",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T01:02:58.426506Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0068/metadata.json"
+  },
+  {
+    "bill_id": "36-0069",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T17:09:23.078501Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0069/metadata.json"
+  },
+  {
+    "bill_id": "36-0070",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T14:39:14.213588Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0070/metadata.json"
+  },
+  {
+    "bill_id": "36-0071",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T01:09:30.325462Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0071/metadata.json"
+  },
+  {
+    "bill_id": "36-0072",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T06:58:47.928716Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0072/metadata.json"
+  },
+  {
+    "bill_id": "36-0073",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T00:10:43.909007Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0073/metadata.json"
+  },
+  {
+    "bill_id": "36-0074",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T08:32:48.168977Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0074/metadata.json"
+  },
+  {
+    "bill_id": "36-0075",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T14:06:39.460034Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0075/metadata.json"
+  },
+  {
+    "bill_id": "36-0076",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T20:02:12.231851Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0076/metadata.json"
+  },
+  {
+    "bill_id": "36-0077",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T01:58:06.822487Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0077/metadata.json"
+  },
+  {
+    "bill_id": "36-0078",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T07:40:30.231395Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0078/metadata.json"
+  },
+  {
+    "bill_id": "36-0079",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T01:51:36.486191Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0079/metadata.json"
+  },
+  {
+    "bill_id": "36-0080",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T04:28:29.706211Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0080/metadata.json"
+  },
+  {
+    "bill_id": "36-0081",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T06:32:39.515096Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0081/metadata.json"
+  },
+  {
+    "bill_id": "36-0082",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T00:17:17.956006Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0082/metadata.json"
+  },
+  {
+    "bill_id": "36-0083",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T20:41:25.847685Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0083/metadata.json"
+  },
+  {
+    "bill_id": "36-0084",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T04:02:22.964531Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0084/metadata.json"
+  },
+  {
+    "bill_id": "36-0085",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T19:06:55.095010Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0085/metadata.json"
+  },
+  {
+    "bill_id": "36-0086",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T14:26:13.857168Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0086/metadata.json"
+  },
+  {
+    "bill_id": "36-0087",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T21:59:51.940296Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0087/metadata.json"
+  },
+  {
+    "bill_id": "36-0088",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T15:38:05.509042Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0088/metadata.json"
+  },
+  {
+    "bill_id": "36-0089",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T02:17:47.167258Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0089/metadata.json"
+  },
+  {
+    "bill_id": "36-0090",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T05:46:57.117889Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0090/metadata.json"
+  },
+  {
+    "bill_id": "36-0091",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T09:18:31.472583Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0091/metadata.json"
+  },
+  {
+    "bill_id": "36-0092",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T05:33:53.073081Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0092/metadata.json"
+  },
+  {
+    "bill_id": "36-0093",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T04:35:01.589192Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0093/metadata.json"
+  },
+  {
+    "bill_id": "36-0094",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T20:47:58.128259Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0094/metadata.json"
+  },
+  {
+    "bill_id": "36-0095",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T18:27:45.644536Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0095/metadata.json"
+  },
+  {
+    "bill_id": "36-0096",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T03:55:49.307501Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0096/metadata.json"
+  },
+  {
+    "bill_id": "36-0097",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T00:36:52.296778Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0097/metadata.json"
+  },
+  {
+    "bill_id": "36-0098",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T16:23:44.768853Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0098/metadata.json"
+  },
+  {
+    "bill_id": "36-0099",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T05:01:09.547029Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0099/metadata.json"
+  },
+  {
+    "bill_id": "36-0100",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T00:30:21.173483Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0100/metadata.json"
+  },
+  {
+    "bill_id": "36-0101",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T15:44:35.772409Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0101/metadata.json"
+  },
+  {
+    "bill_id": "36-0102",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T21:40:16.796535Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0102/metadata.json"
+  },
+  {
+    "bill_id": "36-0103",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T22:39:06.837461Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0103/metadata.json"
+  },
+  {
+    "bill_id": "36-0104",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T23:24:54.252380Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0104/metadata.json"
+  },
+  {
+    "bill_id": "36-0105",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T21:07:35.215381Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0105/metadata.json"
+  },
+  {
+    "bill_id": "36-0106",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T08:52:23.505679Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0106/metadata.json"
+  },
+  {
+    "bill_id": "36-0107",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T15:18:29.634739Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0107/metadata.json"
+  },
+  {
+    "bill_id": "36-0108",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T18:40:48.580465Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0108/metadata.json"
+  },
+  {
+    "bill_id": "36-0109",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T03:49:14.468248Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0109/metadata.json"
+  },
+  {
+    "bill_id": "36-0110",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T03:16:36.608845Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0110/metadata.json"
+  },
+  {
+    "bill_id": "36-0111",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T05:27:19.519091Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0111/metadata.json"
+  },
+  {
+    "bill_id": "36-0112",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T00:04:11.261418Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0112/metadata.json"
+  },
+  {
+    "bill_id": "36-0113",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T14:13:10.275267Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0113/metadata.json"
+  },
+  {
+    "bill_id": "36-0114",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T02:37:23.610275Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0114/metadata.json"
+  },
+  {
+    "bill_id": "36-0115",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T19:00:24.514787Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0115/metadata.json"
+  },
+  {
+    "bill_id": "36-0116",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T02:43:54.396579Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0116/metadata.json"
+  },
+  {
+    "bill_id": "36-0117",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T21:27:10.772024Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0117/metadata.json"
   },
   {
     "bill_id": "36-0118",
     "reason": "download_failed",
-    "metadata_file": "/home/runner/work/vi-36/vi-36/country:us/state:vi/sessions/36/bills/36-0118/metadata.json"
+    "checked_at": "2026-12-29T10:04:16.226447Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0118/metadata.json"
+  },
+  {
+    "bill_id": "36-0119",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T15:05:24.964105Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0119/metadata.json"
+  },
+  {
+    "bill_id": "36-0120",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T16:04:11.869984Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0120/metadata.json"
+  },
+  {
+    "bill_id": "36-0121",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T03:23:08.283046Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0121/metadata.json"
+  },
+  {
+    "bill_id": "36-0122",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T09:38:06.933574Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0122/metadata.json"
+  },
+  {
+    "bill_id": "36-0123",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T08:06:36.518577Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0123/metadata.json"
+  },
+  {
+    "bill_id": "36-0124",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T16:56:18.460229Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0124/metadata.json"
+  },
+  {
+    "bill_id": "36-0125",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T16:49:48.499437Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0125/metadata.json"
+  },
+  {
+    "bill_id": "36-0126",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T05:59:59.177925Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0126/metadata.json"
+  },
+  {
+    "bill_id": "36-0127",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T23:11:49.383075Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0127/metadata.json"
+  },
+  {
+    "bill_id": "36-0128",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T21:53:20.100884Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0128/metadata.json"
+  },
+  {
+    "bill_id": "36-0129",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T22:58:43.661417Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0129/metadata.json"
+  },
+  {
+    "bill_id": "36-0130",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T04:08:54.476109Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0130/metadata.json"
+  },
+  {
+    "bill_id": "36-0132",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T05:20:45.490454Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0132/metadata.json"
+  },
+  {
+    "bill_id": "36-0133",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T20:08:43.499607Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0133/metadata.json"
+  },
+  {
+    "bill_id": "36-0134",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T22:26:00.851002Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0134/metadata.json"
+  },
+  {
+    "bill_id": "36-0135",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T02:04:40.063936Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0135/metadata.json"
+  },
+  {
+    "bill_id": "36-0136",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T02:11:12.007875Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0136/metadata.json"
+  },
+  {
+    "bill_id": "36-0137",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T08:19:45.613711Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0137/metadata.json"
+  },
+  {
+    "bill_id": "36-0138",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T22:32:33.240956Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0138/metadata.json"
+  },
+  {
+    "bill_id": "36-0139",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T15:51:07.439643Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0139/metadata.json"
+  },
+  {
+    "bill_id": "36-0140",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T15:25:00.846923Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0140/metadata.json"
+  },
+  {
+    "bill_id": "36-0141",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T04:15:26.287586Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0141/metadata.json"
+  },
+  {
+    "bill_id": "36-0142",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T03:10:04.371523Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0142/metadata.json"
+  },
+  {
+    "bill_id": "36-0143",
+    "reason": "download_failed",
+    "checked_at": "2026-12-29T08:26:16.732315Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0143/metadata.json"
+  },
+  {
+    "bill_id": "36-0144",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T19:49:09.817484Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0144/metadata.json"
+  },
+  {
+    "bill_id": "36-0145",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T21:01:03.657949Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0145/metadata.json"
+  },
+  {
+    "bill_id": "36-0146",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T18:14:43.022390Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0146/metadata.json"
+  },
+  {
+    "bill_id": "36-0147",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T18:21:14.964028Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0147/metadata.json"
+  },
+  {
+    "bill_id": "36-0148",
+    "reason": "download_failed",
+    "checked_at": "2026-12-28T21:33:44.416753Z",
+    "metadata_file": "country:us/state:vi/sessions/36/bills/36-0148/metadata.json"
   }
 ]
